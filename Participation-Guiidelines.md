@@ -1,0 +1,49 @@
+Welcome to the Practicing Developer’s Workshop!
+
+You're about to enter a dedicated learning space for serious programmers from all corners of the technology world. I’m very happy that you’ve decided to join us.
+
+Please read through the following participation guidelines carefully. They will not only help you get started on the right foot, but will also help you contribute in a useful way to the very unique space we have created here.
+
+## Be excellent to each other
+
+The only way to create an effective learning space is to start from a position of mutual respect for each other as human beings and fellow practitioners.
+
+For this reason, we have a strictly enforced [[Code of Conduct]] that reflects our commitment to providing a harassment-free experience for all participants in 
+The Workshop.
+
+For questions about our policies or to report an issue, email conduct@practicingdeveloper.com.
+
+## Build knowledge together
+
+This space is known for its deep and thoughtful conversations. This is no coincidence: it’s made possible by the way we tend to interact with each other.
+
+Most of our discussions focus on concrete experiences rather than generic opinions, and they tend to include lots of examples to establish a shared sense of context. 
+
+We also try to cast a wide net in our conversations, preferring topics that many participants find interesting  rather than focusing on  very specific questions that would would only be relevant to the people asking them.
+
+Our discussion groups are made up of people from many different cultural, occupational, and technical backgrounds. As long as you can keep that in mind, you will almost certainly get a lot out of any discussion you participate in here.
+
+## Be mindful of where you are
+
+This is not the open, public internet!  It’s a semi-private space that I’ve created in the hopes of providing a useful service to the software development community and those that are impacted by the work of software developers.
+
+In practice, this means that this space is different in two important ways from
+other groups you might be participating in:
+
+(1) If you want to share content from any conversation you see here, it’s necessary
+to get permission from everyone involved in the discussion.
+
+(2) Although I hope this space is useful to you, it’s ultimately up to me to decide
+how to run our learning activities. If I’m not serving your needs well, it’d be best
+to look elsewhere rather than expecting major changes to happen here.
+
+These constraints limit us in some ways, but liberate us in others. The tradeoffs
+should become clear to you as soon as you spend a bit of time here.
+
+## Most importantly, have fun!
+
+Although this is a serious space for study and practice, it's made up of people who are knee-deep in many of the very same problems and challenges that you are. 
+
+You will find that despite all your surface level differences (culture, occupational background, skillset, etc.), that you have just as much in common with your fellow practicing developers.
+
+Discovering these fascinating similarities and differences can and should be a joyful experience, and I hope you use this space to do exactly that.
