@@ -15,7 +15,9 @@ For questions about our policies or to report an issue, email conduct@practicing
 
 This space is known for its deep and thoughtful conversations. This is no coincidence: it’s made possible by the way we tend to interact with each other.
 
-Most of our discussions focus on concrete experiences rather than generic opinions, and they tend to include lots of examples to establish a shared sense of context. 
+Most of our discussions focus on concrete experiences rather than generic opinions, and they tend to include lots of examples to establish a shared sense of context.
+
+![](https://pbs.twimg.com/media/CWrl5w0W4AAdICU.png:large)
 
 We also try to cast a wide net in our conversations, preferring topics that many participants find interesting  rather than focusing on  very specific questions that would would only be relevant to the people asking them.
 
