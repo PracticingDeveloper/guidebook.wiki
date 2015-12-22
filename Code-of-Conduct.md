@@ -24,4 +24,4 @@ We expect participants to follow these rules in all activities and events hosted
 
 ---------
 
-> **NOTE:** This code of conduct is based on the example at [confcodeofconduct.com](http://confcodeofconduct.com/), with  only minor edits to fit the purpose of our learning space.
+> **NOTE:** This code of conduct is based on the example at [confcodeofconduct.com](http://confcodeofconduct.com/), with  only minor edits to fit the purpose of our online learning space.
