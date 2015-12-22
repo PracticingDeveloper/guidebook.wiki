@@ -26,5 +26,6 @@ Conference staff will be happy to help participants contact hotel/venue security
 
 We expect participants to follow these rules at conference and workshop venues and conference-related social events.
 
+---------
 
 > **NOTE:** This code of conduct is based on the example at [confcodeofconduct.com](http://confcodeofconduct.com/), with  only minor edits to fit the purpose of our learning space.
