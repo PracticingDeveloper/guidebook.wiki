@@ -1,4 +1,4 @@
-All participants in the Practicing Developer's Workshop are required to agree with the following code of conduct. This code will be enforced at all times by our staff. We are expecting cooperation from all participants to help ensuring a safe environment for everybody.
+All participants in the Practicing Developer's Workshop are required to agree with the following code of conduct. This code will be enforced at all times by our staff. We are expecting cooperation from all participants to help ensure a safe environment for everybody.
 
 ## Need Help?
 
