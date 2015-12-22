@@ -2,7 +2,7 @@ All participants in the Practicing Developer's Workshop are required to agree wi
 
 ## Need Help?
 
-Send an email to [conduct@practicingdeveloper.com](mailto:conduct@practicingdeveloper.com)
+Send an email to **[conduct@practicingdeveloper.com](mailto:conduct@practicingdeveloper.com)**
 
 ## The Quick Version
 
