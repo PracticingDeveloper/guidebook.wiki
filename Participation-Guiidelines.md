@@ -21,6 +21,8 @@ Most of our discussions focus on concrete experiences rather than generic opinio
 
 We also try to cast a wide net in our conversations, preferring topics that many participants find interesting  rather than focusing on  very specific questions that would would only be relevant to the people asking them.
 
+Unlike many other online discussion groups, we encourage discussing one topic at a time in our main discussion channels (e.g. #general in Slack), so if you see an active conversation happening, try to wait for it to wrap up before changing topics or posting unrelated messages.
+
 Our discussion groups are made up of people from many different cultural, occupational, and technical backgrounds. As long as you can keep that in mind, you will almost certainly get a lot out of any discussion you participate in here.
 
 ## Be mindful of where you are
