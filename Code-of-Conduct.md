@@ -18,7 +18,7 @@ If a participant engages in harassing behavior, the staff may take any action th
 
 If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a member of staff immediately. The best way to do this is to email **conduct@practicingdeveloper.com**.
 
-Our staff will be happy to help participants contact local law enforcement or otherwise assist those experiencing harassment to feel safe in our learning space. We value your participation.
+Our staff will be happy to help participants contact law enforcement or otherwise assist those experiencing harassment to feel safe in our learning space. We value your participation.
 
 We expect participants to follow these rules in all activities and events hosted by the Practicing Developer's Workshop.
 
