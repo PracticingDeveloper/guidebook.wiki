@@ -14,7 +14,7 @@ Harassment includes offensive verbal comments related to gender, gender identity
 
 Participants asked to stop any harassing behavior are expected to comply immediately.
 
-If a participant engages in harassing behavior, the staff may take any action they deem appropriate, including warning the offender or expulsion from the conference with no refund.
+If a participant engages in harassing behavior, the staff may take any action they deem appropriate, including warning the offender or expulsion from the learning space with no refund.
 
 If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a member of staff immediately. The best way to do this is to email **conduct@practicingdeveloper.com**.
 
