@@ -48,7 +48,7 @@ Many of us are working as professional software developers, and others among us 
 
 That said, we have a strict no-recruiting policy for this space. If you happen to get to know people here well enough that they'd feel comfortable hearing from you privately about some opportunity, that's great. But anything short of that is strongly discouraged, to maintain a learning and experience-oriented focus for the space rather than a vocational atmosphere.
 
-*If you're here to find work or to offer jobs to others, then you're looking in the wrong place. But if you're looking to build a career or help others do the same, there are lots of ways we can do that here other than directly offering each other jobs. :-)*
+*To be super clear: If you're here to find work or to offer jobs to others, then you're looking in the wrong place. :-)*
 
 ## Most importantly, have fun!
 
