@@ -46,7 +46,7 @@ should become clear to you as soon as you spend a bit of time here.
 
 Many of us are working as professional software developers, and others among us are preparing for a career in software development. With this in mind, it's natural for the topic of work and career to come up often, and that's fine! General discussions about how to build a good career in software development or specific questions about problems at work are welcome, as long as they might be of interest to others here.
 
-That said, we have a strict no-recruiting policy for this space. If you happen to get to know people here well enough that they'd feel comfortable hearing from you privately about some opportunity, that's great. But anything short of that is strongly discouraged, to maintain a learning and experience-oriented focus for the space rather than a vocational atmosphere.
+That said, we have a strict no-recruiting policy for this space. If you happen to get to know people here well enough that they'd feel comfortable hearing from you privately about some opportunity, that's great. But anything short of that is strongly discouraged -- to maintain a learning and experience-oriented focus for the space rather than a vocational atmosphere.
 
 > **To be super clear about this:** If you're here to find work or to offer jobs to others, then you're looking in the wrong place. But it's a fine place to advance your career through sharing experiences and practicing together. :-)
 
