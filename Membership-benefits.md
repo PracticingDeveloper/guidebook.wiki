@@ -9,7 +9,7 @@ I will be spending at least an hour a day on most week days talking with Worksho
 
 This is quite different than the typical chat room: our [[Participation Guidelines]] and active moderation make the Workshop a great place to exchange experiences with others, to develop and refine your ideas, and to get help whenever you're trying to study something new.
 
-Our group is full of interesting and thoughtful participants, so it's a great place to go whenever you want to talk to people who are dedicated to learning and growing both personally and professionally.
+Our group is full of thoughtful participants, so it's a great place to go whenever you want to talk to people who are dedicated to learning and growing both personally and professionally.
 
 **A dozen Practicing Ruby collaborations**
 
