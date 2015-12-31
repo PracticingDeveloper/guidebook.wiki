@@ -21,4 +21,4 @@ I'm writing a book for O'Reilly called _Programming Beyond Practices_, and you'l
 
 This is something I'm still figuring out, but I plan to run a bunch of events that will help support the work and studies of our members. In 2015 I started experimenting with this idea by running an online weekend retreat where I helped people get some work done on their side projects, and that event worked out great!
 
-Expect to hear more about this soon, but the basic idea is that I will be running some structured events and courses in addition to the daily activities listed above. These events will either be free or deeply discounted for paying members, and there will always be some free spots open for those who need financial assistance.
+Expect to hear more about this soon, but the basic idea is that I will be running some structured events and courses in addition to the daily activities listed above. Members with paid subscriptions will be given substantial discounts on these courses, and there will always be some free spots open for those who need financial assistance.
