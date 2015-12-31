@@ -13,3 +13,9 @@ Members will be able to participate in discussions around the topics we cover be
 **A full book on the non-code aspects of software development**
 
 I'm writing a book for O'Reilly called _Programming Beyond Practices_, and you'll be among the first see each and every part of it as I put it together. The book covers important technical but non-code topics, including software maintenance, rapid prototyping, requirements discovery, etc. Like the Practicing Ruby collaborations, every topic that will become part of the book will serve as an adhoc study group within the Workshop -- allowing anyone who is interested to dig deep into the themes that they find most interesting.
+
+**Events and courses**
+
+This is something I'm still figuring out, but I plan to run a bunch of events that will help support the work and studies of our members. In 2015 I started experimenting with this idea by running an online weekend retreat where I helped people get some work done on their side projects, and that event worked out great!
+
+Expect to hear more about this in 2016, but the basic idea is that I do plan to run some structured events and courses in addition to the daily activities listed above.
