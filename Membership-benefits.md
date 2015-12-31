@@ -4,7 +4,7 @@ It's best to think of the Workshop as a service that's meant to support its memb
 
 **Daily slack conversations about the whole field of software development**
 
-I will be spending at least an hour a day on most days talking with Workshop members about topics relevant to their day-to-day work and studies, along with the occasional deep dive into topics that are likely to expand our horizons a bit.
+I will be spending at least an hour a day on most week days talking with Workshop members about topics relevant to their day-to-day work and studies, along with the occasional deep dive into topics that are likely to expand our horizons a bit.
 
 This is quite different than the typical chat room: our [[Participation Guidelines]] and active moderation make the Workshop a great place to exchange experiences with others, to develop and refine your ideas, and to get help whenever you're trying to study something new.
 
