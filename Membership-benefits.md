@@ -1,5 +1,7 @@
 My main goal for the Practicing Developer's Workshop is to create the best learning space I can for serious programmers from many different backgrounds.
 
+It's best to think of the Workshop as a service that's meant to support its members rather than a specific product, but these are some of the things you can expect to see as a member:
+
 **Daily slack conversations about the whole field of software development**
 
 I will be spending at least an hour a day on most days talking with Workshop members about all sorts of different topics. 
