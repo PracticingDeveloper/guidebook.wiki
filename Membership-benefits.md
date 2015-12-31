@@ -2,7 +2,9 @@ My main goal for the Practicing Developer's Workshop is to create the best learn
 
 **Daily slack conversations about the whole field of software development**
 
-I will be spending at least an hour a day on most days talking with Workshop members about all sorts of different topics. This is quite different than the typical chat room: our [[Participation Guidelines]] and active moderation make the Workshop a great place to exchange experiences with others, to develop and refine your ideas, and to get help whenever you're trying to study something new.
+I will be spending at least an hour a day on most days talking with Workshop members about all sorts of different topics. 
+
+This is quite different than the typical chat room: our [[Participation Guidelines]] and active moderation make the Workshop a great place to exchange experiences with others, to develop and refine your ideas, and to get help whenever you're trying to study something new.
 
 **A dozen Practicing Ruby collaborations**
 
