@@ -21,7 +21,7 @@ Although I leave it up to collaborators to decide how much they want to be activ
 
 I'm writing a book for O'Reilly called _Programming Beyond Practices_, and you'll be among the first see each and every part of it as I put it together. 
 
-The book covers important technical but non-code topics, including software maintenance, rapid prototyping, requirements discovery, etc. Like the Practicing Ruby collaborations, every topic that will become part of the book will serve as an adhoc study group within the Workshop -- allowing anyone who is interested to dig deep into the themes that they find most interesting.
+The book covers important technical but non-code topics; including software maintenance, rapid prototyping, requirements discovery, etc. Like the Practicing Ruby collaborations, every topic that will become part of the book will serve as an adhoc study group within the Workshop -- allowing anyone who is interested to dig deep into the themes that they find most interesting.
 
 **Events and courses**
 
