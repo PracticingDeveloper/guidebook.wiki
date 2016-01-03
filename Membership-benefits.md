@@ -5,7 +5,7 @@ Although the space will evolve to meet the needs of its members, these are the t
 
 ### Daily slack conversations about the whole field of software development
 
-I will be spending at least an hour a day on most week days talking with Workshop members about topics relevant to their day-to-day work and studies, along with the occasional deep dive into more esoteric topics that are likely to expand our horizons a bit.
+I will be spending at least an hour a day on most week days talking with Workshop members about topics that come up in their day-to-day work and studies, along with the occasional deep dive into more esoteric topics that are likely to expand our horizons a bit.
 
 This is quite different than the typical chat room: our [[Participation Guidelines]] and active moderation make the Workshop a great place to exchange experiences with others, to develop and refine your ideas, and to get help whenever you're trying to study something new.
 
