@@ -15,7 +15,9 @@ Our group is full of thoughtful participants, so it's a great place to go whenev
 
 Members will be able to participate in discussions around the topics we cover before, during, and after the articles have been published. This turns each article into an informal guided study group around a deep and interesting topic.
 
-Although I leave it up to collaborators to decide how much they want to be actively involved in discussions within the Workshop, most are very active and interested in the conversations around their topic. Some of our most enjoyable discussions have been with collaborators who know quite a bit about a topic that most of us only have a working knowledge of.
+Although I leave it up to collaborators to decide how much they want to be actively involved in discussions within the Workshop, most are very active and interested in the conversations around their topic. I also spend a minimum of five working days on each collaboration we publish, whether it's to help with research and development, to write and edit drafts, or to guide discussions around the topic.
+
+Some of our most enjoyable discussions have been with collaborators who know quite a bit about a topic that most of us only have a working knowledge of.
 
 ### A full book on the non-code aspects of software development
 
