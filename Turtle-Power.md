@@ -1,6 +1,6 @@
 If a conversation seems to going a bit too fast, you're welcome to post the :turtle: (`:turtle:`) emoji as a gentle reminder to those participating in the discussion to SLOW DOWN!
 
-The reasons for wanting to slow things down are numerous, and so the :turtle: doesn't necessarily mean that someone is Doing It Wrong! Here are a few examples of reasons for asking for a slowdown:
+The reasons for slowing things down are numerous, and so the :turtle: doesn't necessarily mean that someone is Doing It Wrong! Here are a few examples of reasons for asking for a slowdown:
 
 - Too many people are talking at one time and it's hard to keep track of each of their points.
 - Opinions are being shared, but not many examples are being given to help make the opinions understandable for others in the room.
