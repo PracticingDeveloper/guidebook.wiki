@@ -1,4 +1,4 @@
-If a conversation seems to going a bit too fast, you welcome to post the :turtle: (`:turtle`) emoji as a gentle reminder to those participating in the discussion to SLOW DOWN!
+If a conversation seems to going a bit too fast, you welcome to post the :turtle: (`:turtle:`) emoji as a gentle reminder to those participating in the discussion to SLOW DOWN!
 
 The reasons for wanting to slow things down are numerous, and so the :turtle: doesn't necessarily mean that someone is Doing It Wrong! Here are a few examples of reasons for asking for a slowdown:
 
@@ -15,6 +15,6 @@ When this happens, everyone talking should just pause for 30 seconds or so, and 
 
 Don't be discouraged if you see a :turtle: once in a while in response to how you're using the space. But if you see them very often, try to see if you can figure out what's causing that to happen, or head to #meta and ask for clarification.
 
-And by all means, use the :turtle to remind Gregory when he's going to fast. Even as moderator, he's not exempt from Turtle Power -- and may be the one who needs that feedback the most.
+And by all means, use the :turtle: to remind Gregory when he's going to fast. Even as moderator, he's not exempt from Turtle Power -- and may be the one who needs that feedback the most.
 
 (TODO: Lots more details here about how we use Slack.)
