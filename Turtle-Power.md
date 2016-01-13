@@ -11,7 +11,7 @@ The reasons for slowing things down are numerous, and so the :turtle: doesn't ne
 
 Anyone may post the :turtle:, and if many people wish to post it at once because things haven't slowed down yet, that's fine too.
 
-When this happens, everyone talking should just pause for 30 seconds or so, and then conversation can resume, but at a slower pace, ideally with one person sharing an idea or a question at a time. After a few minutes, natural conversation flow can continue, hopefully in a way that keeps more people in the loop.
+When this happens, everyone talking should just pause for 30 seconds or so. After that, conversation can resume at a slower pace -- ideally with one person sharing an idea or a question at a time. After a few minutes, natural conversation flow can continue, hopefully in a way that keeps more people in the loop.
 
 Don't be discouraged if you see a :turtle: once in a while in response to how you're using the space. But if you see them very often, try to see if you can figure out what's causing that to happen, or head to #meta and ask for clarification.
 
