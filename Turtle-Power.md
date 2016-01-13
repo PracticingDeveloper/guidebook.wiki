@@ -4,7 +4,7 @@ The reasons for slowing things down are numerous, and so the :turtle: doesn't ne
 
 - Too many people are talking at one time and it's hard to keep track of each of their points.
 - Opinions are being shared, but not many examples are being given to help make the opinions understandable for others in the room.
-- You have a question or want to get involved in the discussion, but haven't found a natural opening yet.
+- You have a question or want to join the discussion, but haven't found a natural opening yet.
 - The topic is complex, and more time is needed to let things sink in before they can participate in the discussion.
 - You are worried that the discussion might be getting a bit heated, or you yourself feel uncomfortable in some way.
 - Many other possible reasons.
