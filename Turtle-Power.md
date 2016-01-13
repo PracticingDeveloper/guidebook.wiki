@@ -1,4 +1,4 @@
-If a conversation seems to going a bit too fast, you welcome to post the :turtle: (`:turtle:`) emoji as a gentle reminder to those participating in the discussion to SLOW DOWN!
+If a conversation seems to going a bit too fast, you're welcome to post the :turtle: (`:turtle:`) emoji as a gentle reminder to those participating in the discussion to SLOW DOWN!
 
 The reasons for wanting to slow things down are numerous, and so the :turtle: doesn't necessarily mean that someone is Doing It Wrong! Here are a few examples of reasons for asking for a slowdown:
 
