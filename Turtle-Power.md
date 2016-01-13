@@ -15,4 +15,4 @@ When this happens, everyone talking should just pause for 30 seconds or so. Afte
 
 Don't be discouraged if you see a :turtle: once in a while in response to how you're using the space. But if you see them very often, try to see if you can figure out what's causing that to happen, or head to #meta and ask for clarification.
 
-And by all means, use the :turtle: to remind Gregory when he's going to fast. Even as moderator, he's not exempt from Turtle Power -- and may be the one who needs that feedback the most.
+And by all means, use the :turtle: to remind Gregory when he's going too fast. Even as moderator, he's not exempt from Turtle Power -- and may be the one who needs that feedback the most.
