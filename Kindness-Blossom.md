@@ -10,7 +10,7 @@ We're trying to create a group of friendly and thoughtful members, but we're als
 
 * It takes quite a bit of work to clearly express yourself in writing, and so it is easy for even well-intentioned feedback or constructive criticism to sometimes come across as harsh or insensitive. Our group is made up of people from many different cultural backgrounds, and so it's hard to assume a certain baseline when it comes to what is comfortable and uncomfortable in social interactions.
 
-The :blossom: is meant to be a simple reminder for everyone to calm down and try to be good to one another. It's not meant to be a stern rebuke on its own; it signals a mindset of "Let's cool down and start over, shall we?"
+The :blossom: is meant to be a simple reminder for everyone to calm down and try to be good to one another. It's not meant to be a stern rebuke; instead it signals a mindset of "Let's cool down and start over, shall we?"
 
 Anyone may post a :blossom: during an active conversation, even non-participating observers in the room. Whenever that happens, pause briefly, and then pick things up again as soon as you're ready to do so with the goal of being friendly to one another.
 
