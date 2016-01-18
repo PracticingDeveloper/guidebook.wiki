@@ -2,7 +2,7 @@
 
 We're trying to create a group of friendly and thoughtful members, but we're also only human. Here are a few reasons why the :blossom: might be needed from time to time:
 
-* We work in a field that can be stressful at times, and all of us will have bad day once in a while. As much as we'd like to avoid that, sometimes our agitation spills over into how we interact with one another on the internet. Without the usual social cues that come from face-to-face interaction, this can easily go unnoticed unless someone calls attention it it.
+* We work in a field that can be stressful at times, and all of us will have bad day once in a while. Sometimes our agitation spills over into how we interact with one another on the internet. Without the usual social cues that come from face-to-face interaction, this can easily go unnoticed unless someone calls attention it it.
 
 * The public internet is also sometimes a harsh and unforgiving place. Conversations on Reddit, Twitter, Hacker News and similar places can easily become heated, often because the participants are simply not taking the time to try to understand one another.
 
