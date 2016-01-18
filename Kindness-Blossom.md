@@ -12,7 +12,7 @@ We're trying to create a group of friendly and thoughtful members, but we're als
 
 The :blossom: is meant to be a simple reminder for everyone to calm down and try to be good to one another. It's not meant to be a stern rebuke; instead it signals a mindset of "Let's cool down and start over, shall we?"
 
-Anyone may post a :blossom: during an active conversation, even non-participating observers in the room. Whenever that happens, pause briefly, and then pick things up again as soon as you're ready to do so with the goal of being friendly to one another.
+Anyone may post a :blossom: during an active conversation, even non-participating observers in the room. Whenever that happens, pause briefly, and then pick things up again as soon as you're ready to do so with the goal of being considerate of one another.
 
 You can and should use the :blossom: to remind Gregory to be kind. As moderator, he may be the one who needs that feedback the most. 
 
