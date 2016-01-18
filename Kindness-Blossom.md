@@ -1,4 +1,4 @@
-**If you feel like a discussion is getting heated, or someone is being harsh in their interactions, you're welcome to post a :blossom: (`:blossom:`) to remind everyone in the group to "Be Kind".**
+**If you feel like a discussion is getting heated, or someone is being needlessly harsh, you're welcome to post a :blossom: (`:blossom:`) to remind everyone in the group to "Be Kind".**
 
 We're trying to create a group of friendly and thoughtful members, but we're also only human. Here are a few reasons why the :blossom: might be needed from time to time:
 
