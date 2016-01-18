@@ -1,6 +1,6 @@
 If you feel like a discussion is getting heated, or someone is being harsh in their interactions, you're welcome to post a :blossom: (`:blossom:`) to remind everyone in the group to "Be Kind".
 
-* We work in a field that can be stressful at times, so it's natural for each of us to have a bad day once in a while. As much as we'd like to avoid that, sometimes our agitation spills over into how we react with one another on the internet. Without the usual social cues that come from face-to-face interaction, this can easily go unnoticed unless someone calls attention it it.
+* We work in a field that can be stressful at times, and all of us will have bad day once in a while. As much as we'd like to avoid that, sometimes our agitation spills over into how we react with one another on the internet. Without the usual social cues that come from face-to-face interaction, this can easily go unnoticed unless someone calls attention it it.
 
 * The public internet is also sometimes a harsh and unforgiving place. Conversations on Reddit, Twitter, Hacker News and similar places can easily become heated, often because the participants are simply not taking the time to try to understand one another.
 
