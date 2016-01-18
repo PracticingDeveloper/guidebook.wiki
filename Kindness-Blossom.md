@@ -12,4 +12,6 @@ The :blossom: is meant to be a simple reminder for everyone to calm down and try
 
 Anyone may post a :blossom: during an active conversation, even non-participating observers in the room. Whenever that happens, pause briefly, and then pick things up again as soon as you're ready to do so with the goal of being friendly to one another.
 
+You can and should use the :blossom: to remind Gregory to be kind. As moderator, he may be the one who needs that feedback the most. 
+
 > See also: [[Turtle Power]]
