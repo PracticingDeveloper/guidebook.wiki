@@ -1,6 +1,6 @@
 **If you feel like a discussion is getting heated, or someone is being harsh in their interactions, you're welcome to post a :blossom: (`:blossom:`) to remind everyone in the group to "Be Kind".**
 
-We're trying to create a group of friendly and thoughtful members, but even the best among us can sometimes benefit from a reminder to be kind. Here's why:
+We're trying to create a group of friendly and thoughtful members, but we're also only human. Here are a few reasons why the :blossom: might be needed from time to time:
 
 * We work in a field that can be stressful at times, and all of us will have bad day once in a while. As much as we'd like to avoid that, sometimes our agitation spills over into how we interact with one another on the internet. Without the usual social cues that come from face-to-face interaction, this can easily go unnoticed unless someone calls attention it it.
 
