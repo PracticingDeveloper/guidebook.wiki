@@ -6,7 +6,7 @@ The reasons for slowing things down are numerous, and so the :turtle: doesn't ne
 - Opinions are being shared, but not many examples are being given to help make the opinions understandable for others in the room.
 - You have a question or want to join the discussion, but haven't found a natural opening yet.
 - The topic is complex, and more time is needed to let things sink in before they can participate in the discussion.
-- You are worried that the discussion might be getting a bit heated, or you yourself feel uncomfortable in some way.
+- You feel uncomfortable in some way about the current conversation, and want to slow things down so you can address your concern.
 - Many other possible reasons.
 
 Anyone may post the :turtle:, and if many people wish to post it at once because things haven't slowed down yet, that's fine too.
