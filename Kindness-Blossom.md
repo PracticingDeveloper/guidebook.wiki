@@ -6,7 +6,7 @@ We're trying to create a group of friendly and thoughtful members, but we're als
 
 * The public internet is also sometimes a harsh and unforgiving place. Conversations on Reddit, Twitter, Hacker News and similar places can easily become heated, often because the participants are simply not taking the time to try to understand one another.
 
-* Certain issues are also naturally going to create some strong reactions. You may recall things that were sources of conflict from our own work, or in the various community projects you've worked on. When that happens, it's easy to accidentally lash out at others without thinking about the fact that it's an entirely different context.
+* Certain issues are also naturally going to create some strong reactions. You may recall things that were sources of conflict from your own work, or in the various community projects you've worked on. When that happens, it's easy to accidentally lash out at others without thinking about the fact that it's an entirely different context.
 
 * It takes quite a bit of work to clearly express yourself in writing, and so it is easy for even well-intentioned feedback or constructive criticism to sometimes come across as harsh or insensitive. Our group is made up of people from many different cultural backgrounds, and so it's hard to assume a certain baseline when it comes to what is comfortable and uncomfortable in social interactions.
 
