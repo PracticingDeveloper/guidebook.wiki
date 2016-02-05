@@ -4,7 +4,7 @@
 
 
 
-### Quick and easy ways to get started (< 5 mins)
+### Quick and easy ways to get started (coffee break)
 
 1. Read the `#introductions` channel to learn a bit about others, and post your own introduction there as well.
 
@@ -14,7 +14,7 @@
 
 4. Read and respond to the `@here` mentions in `#general` whenever you get a chance. On most days we do check-ins asking the simple question "What are you working on?", and that often leads to interesting ad-hoc discussions. Occasionally, we also ask more specific questions on various software development themes.
 
-### Digging a bit deeper (30 mins or less)
+### Digging a bit deeper (lunch break)
 
 5. Watch live discussions as they happen in `#general`, as chat transcripts are easier to understand in realtime than they are in backlog-format. Even if you weren't the one to start a discussion, feel free to share your own questions and relevant experiences as long as you think they'll be interesting and useful to others.
 
@@ -22,7 +22,7 @@
 
 7. Take something you found in `#index` or `#links` and start discussion back up -- adding in your own experiences or questions, or shifting the focus to a related topic. Use `#general` as long it might be generally interesting... if you want to share something that's more of a tangential note or a small remark to some particular Workshop member, use `#hallway` instead.
 
-### Getting the most out of the space (30+ mins)
+### Getting the most out of the space (dedicated practice)
 
 
 * *#introductions*
