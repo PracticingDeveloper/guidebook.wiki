@@ -6,7 +6,7 @@
 
 ### Quick and easy ways to get started 
 
-> (time commitment ~= coffee break)
+*(time commitment ~= coffee break)*
 
 1. Read the `#introductions` channel to learn a bit about others, and post your own introduction there as well.
 
