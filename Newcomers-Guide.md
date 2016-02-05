@@ -22,7 +22,7 @@
 
 7. Take something you found in `#index` or `#links` and start discussion back up -- adding in your own experiences or questions, or shifting the focus to a related topic. Use `#general` as long it might be generally interesting... if you want to share something that's more of a tangential note or a small remark to some particular Workshop member, use `#hallway` instead.
 
-### Getting the most out of the space (> 30 mins)
+### Getting the most out of the space (30+ mins)
 
 
 * *#introductions*
