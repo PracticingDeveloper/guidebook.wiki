@@ -13,9 +13,7 @@
 
 * Check out the `#links` channel for links to things we've been reading/watching/studying, and feel free to share some links yourself whenever you find something you think folks in the Workshop might like.
 
-* Read and respond to the `@here` mentions in `#general` whenever you get a chance. On most days we do check-ins asking the simple question "What are you working on?", and that often leads to interesting ad-hoc discussions. Occasionally, we also ask more specific questions on various software development themes.
-
------
+* Read and respond to the `@here` mentions in `#general` whenever you get a chance. On most days we do check-ins asking the simple question "What are you working on?", and that often leads to interesting ad-hoc discussions. 
 
 ### Digging a bit deeper
 *(time commitment ~= lunch break)*
@@ -25,8 +23,6 @@
 * Check out discussions and live drafting going on in `#writing` as Gregory works on essays, articles, book chapters, etc. Share your own ideas, stories and feedback in there as long as they're relevant to whatever Gregory is currently working on.
 
 * Take something you found in `#index` or `#links` and start discussion back up -- adding in your own experiences or questions, or shifting the focus to a related topic. Use `#general` as long it might be generally interesting... if you want to share a tangential note or a small comment to some particular Workshop member, use `#hallway` instead.
-
------
 
 
 ### Getting the most out of the space
