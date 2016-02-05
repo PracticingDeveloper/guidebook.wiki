@@ -4,7 +4,7 @@
 
 
 
-### Quick and easy ways to get started (activities that take < 5mins)
+### Quick and easy ways to get started
 
 1. Read the `#introductions` channel to learn a bit about others, and post your own introduction there as well.
 
