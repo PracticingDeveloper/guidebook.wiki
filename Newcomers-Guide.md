@@ -18,7 +18,7 @@
 
 5. Watch live discussions as they happen in `#general`, as chat transcripts are easier to understand in realtime than they are in backlog-format. Even if you weren't the one to start a discussion, feel free to share your own questions and relevant experiences as long as you think they'll be interesting and useful to others.
 
-6. Check out discussions and live drafting going on in `#drafting` as Gregory works on essays, articles, book chapters, etc. Share your own ideas, stories and feedback in there as long as they're relevant to whatever Gregory is currently working on.
+6. Check out discussions and live drafting going on in `#writing` as Gregory works on essays, articles, book chapters, etc. Share your own ideas, stories and feedback in there as long as they're relevant to whatever Gregory is currently working on.
 
 
 ### Getting the most out of the space
