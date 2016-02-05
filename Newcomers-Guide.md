@@ -4,7 +4,7 @@
 
 
 
-#### Easy ways to get started
+**Easy ways to get started:**
 
 1. Read the `#introductions` channel to learn a bit about others, and post your own introduction there as well.
 
