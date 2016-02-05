@@ -10,5 +10,9 @@ This is unique space, unlike anything else you'll find on the internet.
 * *#hallway*
 * *#writing*
 
+This is a stream. Don't try to keep up!
+
+Ask a question, share a story. Read along as a conversation happens.
+
 :blossom: and :turtle:
 
