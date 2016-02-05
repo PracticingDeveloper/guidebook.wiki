@@ -12,7 +12,7 @@
 
 3. Check out the `#links` channel for links to things we've been reading/watching/studying, and feel free to share some links yourself whenever you find something you think folks in the Workshop might like.
 
-4. Read and respond to the `@here` mentions in `#general` whenever you have a few minutes to spare. On most days we do check-ins asking the simple question "What are you working on?", and that often leads to interesting ad-hoc discussions. Occasionally, we also use the room to ask more specific questions on various software development themes.
+4. Read and respond to the `@here` mentions in `#general` whenever you have a few minutes to spare. On most days we do check-ins asking the simple question "What are you working on?", and that often leads to interesting ad-hoc discussions. Occasionally, we also ask more specific questions on various software development themes.
 
 ###  
 
