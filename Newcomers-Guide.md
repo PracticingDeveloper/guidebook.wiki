@@ -4,7 +4,10 @@
 
 This is unique space, unlike anything else you'll find on the internet.
 
+*#introductions*
 *#links*
+*#general* -- kinds of discussions, single topic flow
+*#hallway*
 
 :blossom: and :turtle:
 
