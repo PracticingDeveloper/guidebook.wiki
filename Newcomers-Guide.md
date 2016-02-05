@@ -5,7 +5,6 @@
 
 
 ### Quick and easy ways to get started 
-
 *(time commitment ~= coffee break)*
 
 * Read the `#introductions` channel to learn a bit about others, and post your own introduction there as well.
@@ -17,7 +16,6 @@
 * Read and respond to the `@here` mentions in `#general` whenever you get a chance. On most days we do check-ins asking the simple question "What are you working on?", and that often leads to interesting ad-hoc discussions. Occasionally, we also ask more specific questions on various software development themes.
 
 ### Digging a bit deeper
-
 *(time commitment ~= lunch break)*
 
 * Watch live discussions as they happen in `#general`, as chat transcripts are easier to understand in realtime than they are in backlog-format. Even if you weren't the one to start a discussion, feel free to share your own questions and relevant experiences as long as you think they'll be interesting and useful to others.
