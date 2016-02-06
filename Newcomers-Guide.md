@@ -36,7 +36,7 @@
 
 * Ask questions about the non-code aspects of software development, such as career-related stuff, project management, the business of software, improving your communications skills, etc.
 
-* Ask for feedback on a blog post, article, book, slide deck, or any other learning materials you are preparing. 
+* Ask for feedback on a blog post, article, book, slide deck, or any other learning materials you are preparing, or share work you've already published that you think might be helpful to Workshop members.
 
 * Share ideas or questions about how to improve the Workshop via our `#meta` channel.
 
