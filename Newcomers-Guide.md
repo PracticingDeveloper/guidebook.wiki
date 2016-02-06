@@ -12,7 +12,7 @@ This is a unique space, unlike anything else you'll find on the internet. Please
 
 * A stream rather than an inbox. Don't feel obligated to "catch up" on everything that is going on in the space, just pop in whenever you have some free time. If you do that often enough, you'll get plenty of good use out of the space even if you only catch a small percentage of what we've been working on.
 
-### Quick and easy ways to get started 
+### Quick and easy ways to get involved
 *(time commitment ~= coffee break)*
 
 * Read the `#introductions` channel to learn a bit about others, and post your own introduction there as well.
