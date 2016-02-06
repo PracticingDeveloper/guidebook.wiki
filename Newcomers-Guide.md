@@ -10,12 +10,9 @@ Please use this _Newcomer's Guide_ to find your way around!
 
 * A healthy and useful form of diversion, serving some of the similar purposes of something like Reddit, Hacker News, or Twitter, but in a much more friendly and focused setting.
 
-* A supportive environment for practicing software developers. We are kind to each other, and try to keep our discussions deep, thoughtful, and experience-based.
+* A supportive environment for practicing developers. We are kind to each other, and try to keep our discussions deep, thoughtful, and experience-based.
 
-
-
- 
-
+* A discussion group that is made up of people from many different skill levels, cultural backgrounds, industries, and technical skillsets.
 
 ### Quick and easy ways to get started 
 *(time commitment ~= coffee break)*
