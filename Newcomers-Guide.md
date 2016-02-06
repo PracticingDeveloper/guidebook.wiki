@@ -26,7 +26,7 @@
 
 ### Getting the most out of the space
 
-*(time commitment ~= as much as needed)*
+*(time commitment ~= as much you'd like)*
 
 * Whenever `#general` is free, you're welcome to share a story from your own work or studies -- whether its about a new tool or technique you are practicing, an interesting challenge you've encountered, or anything else that may be of interest to Workshop members.
 
