@@ -2,16 +2,6 @@
 
 This is a unique space, unlike anything else you'll find on the internet. Please use this _Newcomer's Guide_ to find your way around.
 
-### What to expect from the Workshop
-
-* A healthy and useful form of diversion, serving some of the similar purposes of something like Reddit, Hacker News, or Twitter, but in a much more friendly and focused setting.
-
-* A supportive environment for practicing developers. We are kind to each other, and try to keep our discussions deep, thoughtful, and experience-based. Whenever possible, we rely on concrete examples rather than generic opinions to move conversations forward.
-
-* A discussion group that is made up of people from many different skill levels, cultural backgrounds, industries, and technical skill sets. Think of it as a "second space" that can give you a broader perspective on issues than what you might find in your current workplace, local meetup groups, etc.
-
-* A stream rather than an inbox. Don't feel obligated to "catch up" on everything that is going on in the space, just pop in whenever you have some free time. If you do that often enough, you'll get plenty of good use out of the space even if you only catch a small percentage of what we've been working on.
-
 ### Quick and easy ways to get involved
 *(time commitment ~= coffee break)*
 
@@ -49,6 +39,16 @@ This is a unique space, unlike anything else you'll find on the internet. Please
 * Share ideas or questions about how to improve the Workshop via our `#meta` channel.
 
 * **If you have entirely too much time on your hands**, consider joining the `#nomic` channel. Be warned though, that's probably a bad idea.
+
+### What to expect from the Workshop
+
+* A healthy and useful form of diversion, serving some of the similar purposes of something like Reddit, Hacker News, or Twitter, but in a much more friendly and focused setting.
+
+* A supportive environment for practicing developers. We are kind to each other, and try to keep our discussions deep, thoughtful, and experience-based. Whenever possible, we rely on concrete examples rather than generic opinions to move conversations forward.
+
+* A discussion group that is made up of people from many different skill levels, cultural backgrounds, industries, and technical skill sets. Think of it as a "second space" that can give you a broader perspective on issues than what you might find in your current workplace, local meetup groups, etc.
+
+* A stream rather than an inbox. Don't feel obligated to "catch up" on everything that is going on in the space, just pop in whenever you have some free time. If you do that often enough, you'll get plenty of good use out of the space even if you only catch a small percentage of what we've been working on.
 
 ### This guide is a work in progress!
 
