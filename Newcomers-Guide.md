@@ -11,7 +11,7 @@ This is a unique space, unlike anything else you'll find on the internet. Please
 
 * Check out the `#links` channel for links to things we've been reading/watching/studying, and feel free to share some links yourself whenever you find something you think folks in the Workshop might like.
 
-* Read and respond to the `@here` mentions in `#general` whenever you happen to be around. Among other things, we do daily check-ins asking the simple question "What are you working on?", and that often leads to interesting ad-hoc discussions.
+* Read and respond to the `@here` mentions in `#general` whenever you happen to be around. Among other things, we do daily check-ins asking the simple question _"What are you working on?"_, and that often leads to interesting ad-hoc discussions.
 
 ### Digging a bit deeper
 *(time commitment ~= lunch break)*
