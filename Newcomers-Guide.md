@@ -32,7 +32,9 @@
 
 * Attend the weekly scheduled study sessions whenever the discussion topic interests you. See `#news` for announcements about their times and dates.
 
-* Ask questions about areas of the software development field that you're not familiar with, but would like to know more about. For example, if you've always wanted to learn about Clojure, do a `@here` mention asking for recommended learning resources and ideas for where to get started. You can also ask questions about the non-code aspects of software development, such as career-related stuff, project management, the business of software, improving your communications skills, etc.
+* Ask questions about areas of the software development field that you're not familiar with, but would like to know more about. For example, if you've always wanted to learn about Clojure, do a `@here` mention asking for recommended learning resources and ideas for where to get started. 
+
+* Ask questions about the non-code aspects of software development, such as career-related stuff, project management, the business of software, improving your communications skills, etc.
 
 * Share ideas or questions about how to improve the Workshop via our `#meta` channel.
 
