@@ -36,6 +36,8 @@
 
 * Ask questions about the non-code aspects of software development, such as career-related stuff, project management, the business of software, improving your communications skills, etc.
 
+* Ask for feedback on a blog post, article, book, slide deck, or any other learning materials you are preparing. 
+
 * Share ideas or questions about how to improve the Workshop via our `#meta` channel.
 
 * **If you have entirely too much time on your hands**, consider joining the `#nomic` channel. Be warned though, that's probably a bad idea.
