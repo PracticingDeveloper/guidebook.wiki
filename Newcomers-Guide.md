@@ -1,7 +1,5 @@
 <!-- --- title: Newcomer's Guide -->
 
-**Welcome to the Practicing Developer's Workshop!**
-
 This is a unique space, unlike anything else you'll find on the internet. Please use this _Newcomer's Guide_ to find your way around.
 
 ### What to expect from the Workshop
