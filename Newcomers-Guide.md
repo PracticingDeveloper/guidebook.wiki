@@ -40,4 +40,4 @@
 
 * Share ideas or questions about how to improve the Workshop via our `#meta` channel.
 
-
+* **If you have entirely too much time on your hands**, consider joining the `#nomic` channel. Be warned though, that's probably a bad idea.
