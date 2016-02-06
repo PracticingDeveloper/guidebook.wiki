@@ -24,20 +24,16 @@
 
 * Take something you found in `#index` or `#links` and start discussion back up -- adding in your own experiences or questions, or shifting the focus to a related topic. Use `#general` as long it might be generally interesting... if you want to share a tangential note or a small comment to some particular Workshop member, use `#hallway` instead.
 
-
 ### Getting the most out of the space
 
-*(time commitment ~= as much as you want)*
+* Whenever `#general` is free, you're welcome to share a story from your own work or studies -- whether its about a new tool or technique you are practicing, an interesting challenge you've encountered, or anything else that may be of interest to Workshop members.
 
-* *#introductions*
-* *#links*
-* *#general* -- kinds of discussions, single topic flow
-* *#hallway*
-* *#writing*
+* Attend the weekly scheduled study sessions whenever the discussion topic interests you. See `#news` for announcements about their times and dates.
 
-This is a stream. Don't try to keep up!
+* Ask questions about areas of the software development field that you're not familiar with, but would like to know more about. For example, if you've always wanted to learn about Clojure, do a `@here` mention asking for recommended learning resources and ideas for where to get started.
 
-Ask a question, share a story. Read along as a conversation happens.
+* Use the space to ask questions about things you might have a hard time finding support for elsewhere, like career development questions, project management, the business of software, etc. Gregory specializes in this sort of stuff, and will always be happy to help when he can.
 
-:blossom: and :turtle:
+* For things you'd rather not discuss with the whole group, feel free to occasionally send private messages to Gregory for more personal feedback. You're also welcome to use the Workshop to talk privately with other members you meet here, as long as they're comfortable doing so.
+
 
