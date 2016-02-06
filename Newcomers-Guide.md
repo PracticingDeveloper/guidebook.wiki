@@ -6,6 +6,11 @@ This is a unique space, unlike anything else you'll find on the internet.
 
 Please use this _Newcomer's Guide_ to find your way around!
 
+### What to expect from the Workshop
+
+* A healthy and useful form of diversion, serving some of the similar purposes of something like Reddit, Hacker News, or Twitter, but in a much more friendly and focused setting.
+
+
 
 
 ### Quick and easy ways to get started 
