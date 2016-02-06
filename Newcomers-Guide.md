@@ -51,3 +51,7 @@ Please use this _Newcomer's Guide_ to find your way around!
 * Share ideas or questions about how to improve the Workshop via our `#meta` channel.
 
 * **If you have entirely too much time on your hands**, consider joining the `#nomic` channel. Be warned though, that's probably a bad idea.
+
+### This guide is a work in progress!
+
+What else might you like to know? Please get in touch with Gregory with your ideas, suggestions, and questions.
