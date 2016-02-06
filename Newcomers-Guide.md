@@ -16,7 +16,7 @@ This is a unique space, unlike anything else you'll find on the internet. Please
 ### Digging a bit deeper
 *(time commitment ~= lunch break)*
 
-* Watch live discussions as they happen in `#general`, as chat transcripts are easier to understand in realtime than they are in backlog format. Even if you weren't the one to start a discussion, feel free to share your own questions and relevant experiences as long as you think they'll be interesting and useful to others.
+* Watch live discussions as they happen in `#general` -- chat transcripts are easier to understand in realtime than they are in backlog format. Even if you weren't the one to start a discussion, feel free to share your own questions and relevant experiences as long as you think they'll be interesting and useful to others.
 
 * Check out discussions and live drafting going on in `#writing` as Gregory works on essays, articles, book chapters, etc. Share your own ideas, stories and feedback in there as long as they're relevant to whatever Gregory is currently working on.
 
