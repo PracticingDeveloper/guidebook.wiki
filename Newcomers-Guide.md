@@ -50,6 +50,8 @@ This is a unique space, unlike anything else you'll find on the internet. Please
 
 * A stream rather than an inbox. Don't feel obligated to "catch up" on everything that is going on in the space, just pop in whenever you have some free time. If you do that often enough, you'll get plenty of good use out of the space even if you only catch a small percentage of what we've been working on.
 
+* For more details, see our [[Participation Guidelines]] and [[Membership Benefits]]
+
 ### This guide is a work in progress!
 
 What else might you like to know? Please get in touch with Gregory with your ideas, suggestions, and questions.
