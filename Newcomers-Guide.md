@@ -8,9 +8,13 @@ Please use this _Newcomer's Guide_ to find your way around!
 
 ### What to expect from the Workshop
 
-* A healthy and useful form of diversion, serving some of the similar purposes of something like Reddit, Hacker News, or Twitter, but in a much more friendly and focused setting.
+* A healthy and useful form of diversion, serving some of the similar purposes of something like Reddit, Hacker News, or Twitter, but in a much more friendly and focused setting. You'll find plenty of interesting stuff to read here and people to talk to, but without the noise or snark that's common on most of the internet.
+
+* A supportive environment for practicing software developers. The Workshop is made up of people who love to learn, practice, and apply their skills to do useful things for the world. We are kind to each other, and try to keep our discussions deep, thoughtful, and experience-based.
 
 
+
+ 
 
 
 ### Quick and easy ways to get started 
