@@ -28,8 +28,7 @@
 
 *(time commitment ~= as much you'd like)*
 
-* Whenever `#general` is free, you're welcome to share a story from your own work or studies -- whether its about a new tool or technique you are practicing, an interesting challenge you've encountered, or anything else that may be of interest to Workshop members.
-
+* Whenever `#general` is free, you're welcome to share a story from your own work or studies -- whether its about a new tool or technique you are practicing, an interesting challenge you've encountered, or anything else that may be of interest to Workshop members. 
 * Attend the weekly scheduled study sessions whenever the discussion topic interests you. See `#news` for announcements about their times and dates.
 
 * Ask questions about areas of the software development field that you're not familiar with, but would like to know more about. For example, if you've always wanted to learn about Clojure, do a `@here` mention asking for recommended learning resources and ideas for where to get started.
