@@ -10,7 +10,7 @@ This is a unique space, unlike anything else you'll find on the internet. Please
 
 * A discussion group that is made up of people from many different skill levels, cultural backgrounds, industries, and technical skill sets. Think of it as a "second space" that can give you a broader perspective on issues than what you might find in your current workplace, local meetup groups, etc.
 
-* A stream rather than an inbox. Don't feel obligated to "catch up" on everything that is going on in the space, just pop in whenever you have some time. If you do that often enough, you'll get plenty of good use out of the space without needing to feel like you've fallen behind on your reading. The really important discussions will always pop up again or end up being covered in published works.
+* A stream rather than an inbox. Don't feel obligated to "catch up" on everything that is going on in the space, just pop in whenever you have some time. If you do that often enough, you'll get plenty of good use out of the space even if you only catch a small percentage of what we've been working on.
 
 ### Quick and easy ways to get started 
 *(time commitment ~= coffee break)*
