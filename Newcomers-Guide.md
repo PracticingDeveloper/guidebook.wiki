@@ -12,7 +12,7 @@ Please use this _Newcomer's Guide_ to find your way around!
 
 * A supportive environment for practicing developers. We are kind to each other, and try to keep our discussions deep, thoughtful, and experience-based. Whenever possible, we rely on concrete examples rather than generic opinions to move conversations forward.
 
-* A discussion group that is made up of people from many different skill levels, cultural backgrounds, industries, and technical skillsets.
+* A discussion group that is made up of people from many different skill levels, cultural backgrounds, industries, and technical skill sets. Think of it as a "second space" that can give you a broader perspective on issues than what you might find in your current workplace, local meetup groups, etc.
 
 ### Quick and easy ways to get started 
 *(time commitment ~= coffee break)*
