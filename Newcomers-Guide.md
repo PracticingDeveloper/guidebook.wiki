@@ -26,6 +26,8 @@
 
 ### Getting the most out of the space
 
+*(time commitment ~= as much as needed)*
+
 * Whenever `#general` is free, you're welcome to share a story from your own work or studies -- whether its about a new tool or technique you are practicing, an interesting challenge you've encountered, or anything else that may be of interest to Workshop members.
 
 * Attend the weekly scheduled study sessions whenever the discussion topic interests you. See `#news` for announcements about their times and dates.
@@ -35,5 +37,7 @@
 * Use the space to ask questions about things you might have a hard time finding support for elsewhere, like career development questions, project management, the business of software, etc. Gregory specializes in this sort of stuff, and will always be happy to help when he can.
 
 * For things you'd rather not discuss with the whole group, feel free to occasionally send private messages to Gregory for more personal feedback. You're also welcome to use the Workshop to talk privately with other members you meet here, as long as they're comfortable doing so.
+
+* Share ideas or questions about how to improve the Workshop via our `#meta` channel.
 
 
