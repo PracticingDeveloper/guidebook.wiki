@@ -9,4 +9,4 @@ Running the Workshop is a full-time job for me, and so that means it needs a pro
 * Books + other educational products ($15,000)
 * Training events ($15,000)
 
-**Gregory's Salary for 2016: $63,500**
+**Gregory's Salary for 2016:** $63,500
