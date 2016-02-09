@@ -6,5 +6,5 @@ Running the Workshop is a full-time job for me, and so that means it needs a pro
 
 * Workshop Subscriptions ($30,000)
 * Consulting Fees ($30,000)
-* Educational Products (e.g. books + other commissioned works) ($15,000)
+* Books + other educational products ($15,000)
 * Training events ($15,000)
