@@ -3,7 +3,7 @@ programmers from many different backgrounds.
 
 Although the space will evolve to meet the needs of its members, these are the things you can expect to see as a member in 2016.
 
-### Daily "open floor" slack conversations
+### Daily open-floor slack conversations
 
 I will be spending at least an hour a day on most week days talking with Workshop members about topics that come up in their day-to-day work and studies, along with the occasional deep dive into more esoteric topics that are likely to expand our horizons a bit.
 
