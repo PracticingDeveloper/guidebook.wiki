@@ -13,9 +13,9 @@ Our group is full of thoughtful participants, so it's a great place to go whenev
 
 ### Weekly scheduled meetings on specific study topics
 
-In addition to our daily "open floor" discussions, we'll catch up at least once a week for a more formal gathering where we dive deep into a particular topic.
+In addition to our daily "open floor" discussions, we'll catch up at least once a week for a more formal gathering where we dive deep into a particular topic of interest.
 
-Often times these meetings might be focused around an article or conference talk that members find interesting, but we may also get into things like code reading sessions, interactive thought experiments, etc.
+Often times these meetings might be focused around an article or conference talk, but we may also get into things like code reading sessions, interactive thought experiments, etc.
 
 ### A dozen Practicing Ruby collaborations
 
