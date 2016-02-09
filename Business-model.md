@@ -20,6 +20,10 @@ A back of the napkin projection of roughly 70 members at $20/month, 20 members a
 
 ## Subscriber onboarding process
 
+Because the main goal of the Workshop is to create a safe, dedicated learning space... our onboarding process is a bit complicated than the typical online community.
+
+
+
 ## Overall funding goals
 
 **Target Gross Revenue for 2016:** $90,000
