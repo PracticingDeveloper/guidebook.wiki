@@ -16,6 +16,10 @@ We offer paid subscriptions on a sliding scale, with options at $20/month, $40/m
 
 A back of the napkin projection of roughly 70 members at $20/month, 20 members at $40/month, and 10 members at $80/month by mid-March would put us on track for the year.
 
+## Subscriber onboarding process
+
+
+
 ## Overall funding goals
 
 **Target Gross Revenue for 2016:** $90,000
