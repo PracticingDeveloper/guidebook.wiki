@@ -7,8 +7,8 @@ By funding this project in a way that's both community-friendly and ethical, we 
 The Workshop has three unique goals that affect subscription revenue:
 
 * Allowing up to 50% of members to participate free of charge.
-* Keeping the group size reasonably small (no more than 150-250 members total)
-* There are no differences in benefits between free and paid memberships
+* Keeping the group size reasonably small (no more than 150-250 members total).
+* Providing the same benefits to all members, even if they can't pay for a subscription.
 
 These constraints are important for creating the kind of space I'm trying to build, but they do mean that securing funding for the Workshop is less straightforward than the typical paid educational service.
 
