@@ -2,10 +2,11 @@ Running the Workshop is a full-time job, and so that means it needs a proper bus
 
 ## Subscription Goals
 
-The Workshop has two unique goals that affect subscription revenue:
+The Workshop has three unique goals that affect subscription revenue:
 
 * Allowing up to 50% of members to participate free of charge.
 * Keeping the group size reasonably small (no more than 150-250 members total)
+* There are no differences in benefits between free and paid memberships
 
 With this in mind, I am assuming that subscription revenue will not fully fund my work, but instead cover about a third of my total business income in 2016.
 
