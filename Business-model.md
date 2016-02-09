@@ -18,6 +18,8 @@ Because the main goal of the Workshop is to create a safe, dedicated learning sp
 
 * A limited number of new visitors are introduced into the group at any point in time, which means that many people end up on a waitlist. Our goal is to introduce no more than 5-10 new visitors per week, to give us time to properly greet them and help them figure out how to get the most out of the Workshop.
 
+Because of the slow nature of this onboarding process, paid subscriptions go a very long way towards maintaining the sustainability of the space. So if in doubt, please do pay for a membership as long as it isn't a financial burden to you!
+
 ## Subscription Goals
 
 The Workshop has three unique goals that affect subscription revenue:
