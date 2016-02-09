@@ -14,4 +14,5 @@ Rough estimate of target revenue by source:
 
 **Gregory's salary for 2016:** $63,500
 
-**Remaining operating budget if target revenue is hit:** $26,500
+**Remaining operating budget @ 90k gross revenue:** $26,500
+**(at 80% of goal, 72k): $8,500**
