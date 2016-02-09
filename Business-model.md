@@ -10,9 +10,9 @@ Because the main goal of the Workshop is to create a safe, dedicated learning sp
 
 * Gregory periodically reaches out to visitors to see whether the Workshop seems like a good fit for them, and if it is, then they are invited to become members.
 
-* Members are asked to choose between a free plan or one of three paid subscription options ($20/month, $40/month, $80/month). Those who can afford to pay the subscription fee are encouraged to do so because it helps fund the project, but each individual decides this for themselves, and payment is not a condition for joining.
-
 * As long as a member abides by the [[Participation Guidelines]] and stays reasonable active within the group, they are welcome to stay for as long as they'd like. Activity isn't necessarily measured by participation in conversations: those who pop in at least once a week for 15-20 minutes to observe what has been going on in the Workshop are considered active! Those who disappear for six months, are not.
+
+* Members are asked to choose between a free plan or one of three paid subscription options ($20/month, $40/month, $80/month). Those who can afford to pay the subscription fee are encouraged to do so because it helps fund the project, but each individual decides this for themselves, and payment is not a condition for joining.
 
 * Visitors who don't want to commit to membership are eventually asked to leave the space -- we are trying to build long term continuity within the group,
 
