@@ -2,6 +2,20 @@ Running the Workshop is a full-time job, and so that means it needs a proper bus
 
 By funding this project in a way that's both community-friendly and ethical, we can help make sure this space continues to thrive in the months and years to come.
 
+## Subscriber onboarding process
+
+Because the main goal of the Workshop is to create a safe, dedicated learning space... our onboarding process is a bit complicated than the typical online discussion group.
+
+* New participants are invited by Gregory, and encouraged to spend a few weeks as *visitors*. During this period, visitors can check out what we're doing in the Workshop, and begin to get a feel for our [[Participation Guidelines]] and [[Membership Benefits]].
+
+* Gregory periodically reaches out to visitors to see whether the Workshop seems like a good fit for them, and if it is, then they are invited to become members.
+
+* Members are asked to choose between a free plan or one of three paid subscription options ($20/month, $40/month, $80/month). Those who can afford to pay the subscription fee are encouraged to do so because it helps fund the project, but each individual decides this for themselves, and payment is not a condition for joining.
+
+* As long as a member abides by the [[Participation Guidelines]] and stays reasonable active within the group, they are welcome to stay for as long as they'd like. Activity isn't necessarily measured by participation in conversations: those who pop in at least once a week for 15-20 minutes to observe what has been going on in the Workshop are considered active! Those who disappear for six months, are not.
+
+* Visitors who do not wish to commit to membership are eventually asked to leave the space, because we are trying to build long term continuity within the group. However, a visitor can always try again by requesting an invite from Gregory when they have more time to get involved.
+
 ## Subscription Goals
 
 The Workshop has three unique goals that affect subscription revenue:
@@ -17,13 +31,6 @@ With this in mind, I am assuming that subscription revenue will not fully fund m
 We offer paid subscriptions on a sliding scale, with options at $20/month, $40/month, and $80/month. As of early February 2015, about half of paying members have selected the $20/month option, but about two-thirds of revenue comes from the higher plans.
 
 A back of the napkin projection of roughly 70 members at $20/month, 20 members at $40/month, and 10 members at $80/month by mid-March would put us on track for the year.
-
-## Subscriber onboarding process
-
-Because the main goal of the Workshop is to create a safe, dedicated learning space... our onboarding process is a bit complicated than the typical online discussion group.
-
-
-
 ## Overall funding goals
 
 **Target Gross Revenue for 2016:** $90,000
