@@ -11,7 +11,7 @@ This is quite different than the typical chat room: our [[Participation Guidelin
 
 Our group is full of thoughtful participants, so it's a great place to go whenever you want to talk to people who are dedicated to learning and growing both personally and professionally.
 
-### Weekly scheduled meetings on specific study topics
+### Weekly scheduled study sessions
 
 In addition to our daily "open floor" discussions, we'll catch up at least once a week for a more formal gathering where we dive deep into a particular topic of interest.
 
