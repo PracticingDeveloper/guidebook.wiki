@@ -4,7 +4,7 @@ By funding this project in a way that's both community-friendly and ethical, we 
 
 ## Subscriber onboarding process
 
-Because the main goal of the Workshop is to create a safe, dedicated learning space... our onboarding process is a bit complicated than the typical online discussion group.
+Because the main goal of the Workshop is to create a safe, dedicated learning space, our onboarding process is much more complicated than the typical online discussion group.
 
 * New participants are invited by Gregory, and encouraged to spend a few weeks as *visitors*. During this period, visitors can check out what we're doing in the Workshop, and begin to get a feel for our [[Participation Guidelines]] and [[Membership Benefits]].
 
