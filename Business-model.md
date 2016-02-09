@@ -14,7 +14,7 @@ Because the main goal of the Workshop is to create a safe, dedicated learning sp
 
 * Members are asked to choose between a free plan or one of three paid subscription options ($20/month, $40/month, $80/month). Those who can afford to pay the subscription fee are encouraged to do so because it helps fund the project, but each individual decides this for themselves, and payment is not a condition for joining.
 
-* Visitors who don't want to commit to membership are eventually asked to leave the space -- we are trying to build long term continuity within the group,
+* Visitors who don't want to commit to membership are eventually asked to leave the space. We are trying to build long term continuity within the group, because that can lead to a very rich learning and practice environment. Those who only pop in every few months wouldn't benefit much from what we're doing here.
 
 * A limited number of new visitors are introduced into the group at any point in time, which means that many people end up on a waitlist. Our goal is to introduce no more than 5-10 new visitors per week, to give us time to properly greet them and help them figure out how to get the most out of the Workshop.
 
