@@ -2,7 +2,7 @@ Running the Workshop is a full-time job, and so that means it needs a proper bus
 
 By funding this project in a way that's both community-friendly and ethical, we can help make sure this space continues to thrive in the months and years to come.
 
-## Subscriber onboarding process
+## Member onboarding process
 
 Because the main goal of the Workshop is to create a safe, dedicated learning space, our onboarding process is much more complicated than the typical online discussion group.
 
