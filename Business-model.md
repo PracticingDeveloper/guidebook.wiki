@@ -1,5 +1,8 @@
 Running the Workshop is a full-time job, and so that means it needs a proper business model.
 
+
+## Revenue goals
+
 **Target Gross Revenue for 2016:** $90,000
 
 * Workshop subscriptions ($30,000)
