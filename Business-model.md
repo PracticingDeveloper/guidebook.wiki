@@ -1,6 +1,6 @@
 Running the Workshop is a full-time job, and so that means it needs a proper business model.
 
-By making sure this project is properly funded in a way that's both community-friendly and ethical, we can help make sure this space continues to thrive in the months and years to come.
+By funding this project in a way that's both community-friendly and ethical, we can help make sure this space continues to thrive in the months and years to come.
 
 ## Subscription Goals
 
