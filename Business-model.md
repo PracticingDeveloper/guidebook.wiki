@@ -8,7 +8,7 @@ The Workshop has two unique challenges that affect subscription revenue:
 * A goal of keeping the group size reasonably small (no more than 150-250 members total)
 
 
-## Overall revenue goals
+## Overall funding goals
 
 **Target Gross Revenue for 2016:** $90,000
 
