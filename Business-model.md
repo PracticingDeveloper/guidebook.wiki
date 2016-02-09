@@ -34,4 +34,4 @@ Rough estimate of target revenue by source:
 **Remaining operating budget after salary:** <br/>
 $26,500 at 100% of goal, $8500 at 80% of goal.
 
-> The following projections roughly reflect the goal of spending a minimum 50% of my time on Workshop [[Membership Benefits]], while leaving some room for doing work out in the field as well as doing specialized training events from time to time.
+> The following projections roughly reflect the goal of spending a minimum 50% of my time on the Workshop's [[Membership Benefits]], while leaving some room for doing work out in the field as well as doing specialized training events from time to time.
