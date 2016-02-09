@@ -20,6 +20,8 @@ A back of the napkin projection of roughly 70 members at $20/month, 20 members a
 
 ## Overall funding goals
 
+> The following projections roughly reflect the goal of spending a minimum 50% of my working hours on things that benefit all Workshop members (Slack conversations, early access to my various educational projects, and other members-only benefits), while leaving some room for doing work out in the field as well as doing specialized training events from time to time.
+
 **Target Gross Revenue for 2016:** $90,000
 
 Rough estimate of target revenue by source:
@@ -33,7 +35,5 @@ Rough estimate of target revenue by source:
 
 **Remaining operating budget after salary:** <br/>
 $26,500 at 100% of goal, $8500 at 80% of goal.
-
-> These projections roughly reflect the goal of spending a minimum 50% of my working hours on things that benefit all Workshop members (Slack conversations, early access to my various educational projects, and other members-only benefits)
 
 
