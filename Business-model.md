@@ -9,4 +9,4 @@ Running the Workshop is a full-time job for me, and so that means it needs a pro
 
 **Gregory's salary for 2016:** $63,500
 
-**Remaining operating budget if target revenue is hit:** 26,500
+**Remaining operating budget if target revenue is hit:** $26,500
