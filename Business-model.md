@@ -2,10 +2,14 @@ Running the Workshop is a full-time job, and so that means it needs a proper bus
 
 ## Subscription Goals
 
-The Workshop has two unique challenges that affect subscription revenue:
+The Workshop has two unique goals that affect subscription revenue:
 
-* A goal of allowing up to 50% of members to participate free of charge.
-* A goal of keeping the group size reasonably small (no more than 150-250 members total)
+* Allowing up to 50% of members to participate free of charge.
+* Keeping the group size reasonably small (no more than 150-250 members total)
+
+With this in mind, I am assuming that subscription revenue will not fully fund my work, but instead cover about a third of my total business income in 2016.
+
+
 
 
 ## Overall funding goals
