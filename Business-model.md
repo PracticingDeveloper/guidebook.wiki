@@ -12,7 +12,7 @@ These constraints are important for creating the kind of space I'm trying to bui
 
 With this in mind, I am assuming that subscription revenue will not fully fund my work, but instead cover about a third of my total business income in 2016.
 
-We offer paid subscriptions on a sliding scale, with options at $20/month, $40/month, and $80/month.
+We offer paid subscriptions on a sliding scale, with options at $20/month, $40/month, and $80/month. As of early February 2015, about half of paying members have selected the $20/month option, but about two-thirds of revenue comes from the higher plans.
 
 A back of the napkin projection of roughly 70 members at $20/month, 20 members at $40/month, and 10 members at $80/month by mid-March would put us on track for the year.
 
