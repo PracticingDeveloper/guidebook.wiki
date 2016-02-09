@@ -1,4 +1,4 @@
-Running the Workshop is a full-time job for me, and so that means it needs a proper business model.
+Running the Workshop is a full-time job, and so that means it needs a proper business model.
 
 **Target Top-line Revenue for 2016:** $90,000
 
