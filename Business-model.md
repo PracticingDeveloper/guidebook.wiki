@@ -14,7 +14,9 @@ Because the main goal of the Workshop is to create a safe, dedicated learning sp
 
 * As long as a member abides by the [[Participation Guidelines]] and stays reasonable active within the group, they are welcome to stay for as long as they'd like. Activity isn't necessarily measured by participation in conversations: those who pop in at least once a week for 15-20 minutes to observe what has been going on in the Workshop are considered active! Those who disappear for six months, are not.
 
-* Visitors who don't want to commit to membership are eventually asked to leave the space -- we are trying to build long term continuity within the group. However, a visitor can always try again by requesting an invite from Gregory when they have more time to get involved.
+* Visitors who don't want to commit to membership are eventually asked to leave the space -- we are trying to build long term continuity within the group,
+
+* A limited number of new visitors are introduced into the group at any point in time, which means that many people end up on a waitlist. Our goal is to introduce no more than 5-10 new visitors per week, to give us time to properly greet them and help them figure out how to get the most out of the Workshop.
 
 ## Subscription Goals
 
