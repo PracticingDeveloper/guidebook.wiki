@@ -8,6 +8,8 @@ The Workshop has three unique goals that affect subscription revenue:
 * Keeping the group size reasonably small (no more than 150-250 members total)
 * There are no differences in benefits between free and paid memberships
 
+These constraints are important for creating the kind of space I'm trying to build, but they do mean that securing funding for the Workshop is less straightforward than the typical paid educational service.
+
 With this in mind, I am assuming that subscription revenue will not fully fund my work, but instead cover about a third of my total business income in 2016.
 
 We offer paid subscriptions on a sliding scale, with options at $20/month, $40/month, and $80/month.
