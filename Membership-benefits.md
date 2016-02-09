@@ -11,6 +11,12 @@ This is quite different than the typical chat room: our [[Participation Guidelin
 
 Our group is full of thoughtful participants, so it's a great place to go whenever you want to talk to people who are dedicated to learning and growing both personally and professionally.
 
+### Weekly scheduled meetings on specific study topics
+
+In addition to our daily "open floor" discussions, we'll catch up at least once a week for a more formal gathering where we dive deep into a particular topic.
+
+Often times these meetings might be focused around an article or conference talk that members find interesting, but we may also get into things like code reading sessions, interactive thought experiments, etc.
+
 ### A dozen Practicing Ruby collaborations
 
 Members will be able to participate in discussions around the topics we cover before, during, and after the articles have been published. This turns each article into an informal guided study group around a deep and interesting topic.
