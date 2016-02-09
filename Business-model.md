@@ -2,8 +2,8 @@ Running the Workshop is a full-time job, and so that means it needs a proper bus
 
 **Target Gross Revenue for 2016:** $90,000
 
-* Workshop Subscriptions ($30,000)
-* Consulting Fees ($30,000)
+* Workshop subscriptions ($30,000)
+* Consulting fees ($30,000)
 * Books + other educational products ($15,000)
 * Training events ($15,000)
 
