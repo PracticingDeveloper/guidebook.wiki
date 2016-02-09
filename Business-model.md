@@ -35,7 +35,12 @@ With this in mind, I am assuming that subscription revenue will not fully fund m
 We offer paid subscriptions on a sliding scale, with options at $20/month, $40/month, and $80/month. As of early February 2015, about half of paying members have selected the $20/month option, but about two-thirds of revenue comes from the higher plans.
 
 A back of the napkin projection of roughly 70 members at $20/month, 20 members at $40/month, and 10 members at $80/month by mid-March would put us on track for the year.
-## Overall funding goals
+
+## Comprehensive funding goals
+
+Because subscriptions are only expected to cover about 1/3 of my business income, you may be wondering where the other 2/3 will come from. You may also be curious about the exact revenue numbers I'm trying to hit.
+
+Well, then look no further. Here's the breakdown!
 
 **Target Gross Revenue for 2016:** $90,000
 
