@@ -11,7 +11,9 @@ This is a unique space, unlike anything else you'll find on the internet. Please
 
 * Check out the `#links` channel for links to things we've been reading/watching/studying, and feel free to share some links yourself whenever you find something you think folks in the Workshop might like.
 
-* Read and respond to the `@here` mentions in `#general` whenever you happen to be around. Among other things, we do daily check-ins asking the simple question _"What are you working on?"_, and that often leads to interesting ad-hoc discussions.
+* Post to `#check-ins` whenever you want to share a quick status update on what you're working on and studying. Read the posts there from others to get a feel for what they've been up to.
+
+* Read and respond to the `@here` mentions in `#general` whenever you happen to be around. We typically use mentions to kick off new open discussion topics, or to ask questions that might be interesting to the group.
 
 ### Digging a bit deeper
 *(time commitment ~= lunch break)*
