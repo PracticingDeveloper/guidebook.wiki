@@ -1,4 +1,4 @@
-You're about to enter a dedicated learning space for serious programmers from all corners of the technology world. I’m very happy that you’ve decided to join us.
+You're about to enter a dedicated learning space for programmers from all corners of the technology world. I’m very happy that you’ve decided to join us.
 
 Please read through the following participation guidelines carefully. They will not only help you get started on the right foot, but will also help you contribute in a useful way to the very unique space we have created here.
 
